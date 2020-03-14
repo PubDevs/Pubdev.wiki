@@ -4,4 +4,4 @@
 
 ### todo lo aquí contenido es con el fin de que puedas unirte y colaborar con nuestro proyecto social. 
 
-> [Como correr el proyecto](https://github.com/PubDevs/Pubdev/wiki/Uso)
+* [[Uso]]
